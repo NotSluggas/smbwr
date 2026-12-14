@@ -203,18 +203,18 @@ TALKING_FLOWER_NAMES = [
     "ObjectTalkingFlowerAfar",
     "ObjectTalkingFlowerCheckBuried",
     "ObjectTalkingFlowerFive",
-    "ObjectTalkingFlowerJumpOut", #ObjectTalkingFlowerJumpOut --> MessageList & SubMessageList
+    "ObjectTalkingFlowerJumpOut",
     "ObjectTalkingFlowerMissType",
     "ObjectTalkingFlowerMissTypeAir",
-    "ObjectTalkingFlowerOnOffBlock", #ObjectTalkingFlowerOnOffBlock --> MessageList & SubMessageList
+    "ObjectTalkingFlowerOnOffBlock",
     "ObjectTalkingFlowerPot",
-    "ObjectTalkingFlowerPulling", #ObjectTalkingFlowerPulling --> MessageList & SubMessageList
-    "ObjectTalkingFlowerPullingCheckBuried", #ObjectTalkingFlowerPulling --> MessageList & SubMessageList
+    "ObjectTalkingFlowerPulling",
+    "ObjectTalkingFlowerPullingCheckBuried",
     "ObjectTalkingFlowerS",
-    "ObjectTalkingFlowerSensor", #ObjectTalkingFlowerSensor --> MessageList & SubMessageList
+    "ObjectTalkingFlowerSensor",
     "ObjectTalkingFlowerSlidePress",
-    "ObjectTalkingFlowerWater", #ObjectTalkingFlowerWater --> MessageList & SubMessageList
-    "SoundRhythmTalkingFlower", #ObjectTalkingFlowerJumpOut --> MessageList & SubMessageList
+    "ObjectTalkingFlowerWater",
+    "SoundRhythmTalkingFlower",
     "SoundRhythmTalkingFlowerAir",
     "TimelineEventTalkingFlower"
 ]
