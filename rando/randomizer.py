@@ -61,6 +61,8 @@ class MainWindow(QWidget):
         self.wetimer_checkbox = self.make_checkbox("Randomize Timer?", True, None, parent=self.we_layout)
         self.lc_layout.addWidget(self.we_frame)
 
+        self.tf_checkbox = self.make_checkbox("Randomize Talking Flower Dialogue?", False, parent=self.lc_layout)
+
         self.lc_frame.setVisible(False)
         self.left_side.addWidget(self.lc_frame)
 
@@ -164,8 +166,7 @@ class MainWindow(QWidget):
             self.seed_input.setText(f"{random.randint(-2147483648, 2147483647)}")
 
         normal_seed = self.seed_input.text()
-        seed = hash(normal_seed)
-        random.seed(seed)
+        random.seed(normal_seed)
 
         self.content_print(f"Starting randomization with seed {normal_seed}")
 
@@ -176,7 +177,7 @@ class MainWindow(QWidget):
         if self.text_checkbox.isChecked():
             randomize_text(self.content_print)
         if self.lc_checkbox.isChecked():
-            randomize_level_content(self.content_print, self.en_checkbox.isChecked(), self.we_checkbox.isChecked(), True, True, self.wetimer_checkbox.isChecked())
+            randomize_level_content(self.content_print, self.en_checkbox.isChecked(), self.we_checkbox.isChecked(), True, True, self.wetimer_checkbox.isChecked(), self.tf_checkbox.isChecked())
 
         self.content_print("Randomization finished!")
         self.randomize_button.setEnabled(True)

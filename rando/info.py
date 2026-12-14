@@ -197,3 +197,24 @@ EnemyWonderSanta
 EnemyWonderSantaIronBall
 EnemyZundoko
 EnemyZundoko_Bind""".split("\n")
+
+TALKING_FLOWER_NAMES = [
+    "ObjectTalkingFlower",
+    "ObjectTalkingFlowerAfar",
+    "ObjectTalkingFlowerCheckBuried",
+    "ObjectTalkingFlowerFive",
+    "ObjectTalkingFlowerJumpOut", #ObjectTalkingFlowerJumpOut --> MessageList & SubMessageList
+    "ObjectTalkingFlowerMissType",
+    "ObjectTalkingFlowerMissTypeAir",
+    "ObjectTalkingFlowerOnOffBlock", #ObjectTalkingFlowerOnOffBlock --> MessageList & SubMessageList
+    "ObjectTalkingFlowerPot",
+    "ObjectTalkingFlowerPulling", #ObjectTalkingFlowerPulling --> MessageList & SubMessageList
+    "ObjectTalkingFlowerPullingCheckBuried", #ObjectTalkingFlowerPulling --> MessageList & SubMessageList
+    "ObjectTalkingFlowerS",
+    "ObjectTalkingFlowerSensor", #ObjectTalkingFlowerSensor --> MessageList & SubMessageList
+    "ObjectTalkingFlowerSlidePress",
+    "ObjectTalkingFlowerWater", #ObjectTalkingFlowerWater --> MessageList & SubMessageList
+    "SoundRhythmTalkingFlower", #ObjectTalkingFlowerJumpOut --> MessageList & SubMessageList
+    "SoundRhythmTalkingFlowerAir",
+    "TimelineEventTalkingFlower"
+]
